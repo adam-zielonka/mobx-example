@@ -25,3 +25,6 @@ dist-ssr
 
 coverage
 *.xml
+
+# npm (StackBlitz installs with npm)
+package-lock.json
