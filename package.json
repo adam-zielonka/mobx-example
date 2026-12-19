@@ -30,7 +30,7 @@
     "eslint-plugin-react": "^7.37.5",
     "happy-dom": "^21.0.4",
     "typescript": "^4.9.5",
-    "vite": "^8.4.2",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.14.0",
